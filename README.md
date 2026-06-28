@@ -20,3 +20,6 @@ It’s easy to judge a khoji dog by its breed or appearance, but every dog cente
 ➡️ Supervise them during outdoor time.
 ➡️ Try comfort measures like background noise.
 #armydogcentre #armydogcentercontactnumber #dogscentrenearme #dogcenter #Khojidognearme #Snifferdogs #detectivedogs #Searchingdogs #trackingdogs #Khojidogcentre #armydog #armydogcenter #dogs #dogwalker #dogwalking #dog #khojikutanearme #khojikutapakistan #ArmyDogs #armydogcenter #armydogscentre #dogcenter #armydogcenterinpakistan #dogcentrein  #dog #center #armydogcenter #khoji #khojikutta #khojidogs  #khojidogcenter #snifferdogcenter #Jhelumdogcenter #armydog #dogcentre  #detectivedogcenter #center #armydogcenter #armydogcentre #jhelumdogcentre
+mkdir voyage-semantic-search
+cd voyage-semantic-search
+pip install --upgrade voyageai numpy datasets
